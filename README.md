@@ -5,7 +5,8 @@ See my:
 - Blog: [<b>https://lauyikfung.github.io/blog</b>](https://lauyikfung.github.io/blog)
 
 ## My Projects
-
+- **MARS-M**: When Variance Reduction Meets Matrices: [Paper](https://arxiv.org/abs/2510.21800), [github](https://github.com/AGI-Arena/MARS/tree/main/MARS_M)
+- **Robust Layerwise Scaling Rules by Proper Weight Decay Tuning**: [Paper](https://arxiv.org/abs/2510.15262)
 - **RPG**: On the Design of KL-Regularized Policy Gradient Algorithms for LLM Reasoning: [Paper](https://arxiv.org/abs/2505.17508), [github](https://github.com/complex-reasoning/RPG)
 - **Kimi K1.5**: Scaling Reinforcement Learning with LLMs: [Paper](https://arxiv.org/abs/2501.12599)
 - **TPA**: Tensor Product Attention Is All You Need: [Paper](https://arxiv.org/abs/2501.06425), [github](https://github.com/tensorgi/T6)
